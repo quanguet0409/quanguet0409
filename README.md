@@ -10,8 +10,9 @@
 
 <!-- Enhanced Social Badges with Icons -->
 <p align="center">
-  <a href="www.linkedin.com/in/quangg0409">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/quangg0409" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
+</a>
   </a>
   <a href="https://github.com/quanguet0409">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
